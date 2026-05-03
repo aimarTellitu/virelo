@@ -1,0 +1,18 @@
+# Auto-detect text files; force LF on commit and checkout.
+# Linux and macOS use LF natively; this also normalises any Windows contributor.
+* text=auto eol=lf
+
+# Binary fixtures and runtime artefacts — never normalise.
+*.pst       binary
+*.sqlite    binary
+*.sqlite3   binary
+*.db        binary
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.ico       binary
+*.pdf       binary
+*.zip       binary
+*.tar.gz    binary
+*.whl       binary
